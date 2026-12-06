@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNSTRUGGLE LABS – Unstruggle jezelf.</title>
+<meta name="description" content="UNSTRUGGLE: dagelijkse sachet voor focus en prestatie, zonder cafeïne. Schrijf je in voor de launch en krijg 10% korting.">
+<style>
+:root{--bg:#0d0f0e;--card:#161a18;--line:#26302b;--text:#f2f5f3;--muted:#9aa7a0;--green:#2ee66b;--red:#ff4d4d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--green)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:24px 0}
+.logo{font-weight:900;letter-spacing:.06em;font-size:22px;display:flex;align-items:center;gap:1px}
+.logo small{font-weight:600;color:var(--muted);letter-spacing:.2em;font-size:12px;margin-left:10px}
+.bat{display:inline-flex;flex-direction:column;align-items:center;margin:0 1px;transform:translateY(2px)}
+.bat i{width:5px;height:3px;background:var(--text);border-radius:1px 1px 0 0}
+.bat b{width:11px;height:20px;border:2px solid var(--text);border-radius:3px;display:flex;flex-direction:column;justify-content:flex-end;padding:1px;overflow:hidden}
+.bat b span{display:block;width:100%;height:30%;background:var(--red);border-radius:1px;animation:charge 3.5s ease-in-out infinite}
+@keyframes charge{0%{height:15%;background:var(--red)}60%,100%{height:100%;background:var(--green)}}
+.hero{padding:56px 0 40px;display:grid;gap:40px;grid-template-columns:1.2fr 1fr;align-items:center}
+.tag{display:inline-block;border:1px solid var(--line);color:var(--green);font-size:13px;font-weight:600;padding:4px 12px;border-radius:99px;margin-bottom:18px}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.02;font-weight:900;letter-spacing:-.02em}
+.sub{font-size:20px;color:var(--muted);margin-top:16px}
+.sub strong{color:var(--text)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.price{display:flex;align-items:baseline;gap:12px;margin:6px 0 4px}
+.price .now{font-size:40px;font-weight:900}
+.price s{color:var(--muted);font-size:18px}
+.badge{background:var(--green);color:#06210f;font-weight:800;font-size:12px;padding:3px 9px;border-radius:99px}
+.small{color:var(--muted);font-size:14px}
+form{display:grid;gap:12px;margin-top:18px}
+label{font-size:14px;color:var(--muted);display:grid;gap:6px}
+input,select{background:#0f1311;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:13px 14px;font-size:16px;width:100%}
+input:focus,select:focus{outline:2px solid var(--green);border-color:transparent}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:13px}
+.check input{width:auto;margin-top:4px}
+button{background:var(--green);color:#06210f;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:800;cursor:pointer}
+button:hover{filter:brightness(1.08)}
+.hidden{display:none}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;font-weight:800;margin-bottom:22px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.ing{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.ing b{display:block;font-size:17px}
+.ing span{color:var(--green);font-weight:700;font-size:14px}
+.ing p{color:var(--muted);font-size:14px;margin-top:6px}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.points div{padding:18px;border-left:3px solid var(--green);background:var(--card);border-radius:0 12px 12px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--muted);margin-top:10px;font-size:15px}
+footer{padding:36px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo" aria-label="UNSTRUGGLE LABS">UNSTRUGG<span class="bat" aria-hidden="true"><i></i><b><span></span></b></span>E <small>LABS</small></div>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="tag">Pre-order · levering begin mei 2027</div>
+    <h1>Unstruggle jezelf.</h1>
+    <p class="sub"><strong>Focus &amp; prestatie. Zonder cafeïne.</strong><br>Eén sachet per dag. 7 werkzame stoffen, open doseringen, 100% vegan. Ontwikkeld met een zorgprofessional achter het merk.</p>
+  </div>
+
+  <div class="card" id="preorder">
+    <span class="badge">LAUNCHKORTING −10%</span>
+    <div class="price"><span class="now">€35,95</span><s>€39,95</s></div>
+    <p class="small">Doos met 28 sachets · 4 weken · incl. btw</p>
+    <form name="preorder" method="POST" action="https://formsubmit.co/info@puurheidhealthcare.nl">
+      <input type="hidden" name="_next" value="https://puurheidhealthcare.nl/unstruggle/bedankt.html">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_subject" value="Nieuwe UNSTRUGGLE pre-order inschrijving">
+      <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off">
+      <label>Naam<input type="text" name="naam" required autocomplete="name"></label>
+      <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+      <label>Aantal dozen
+        <select name="aantal">
+          <option>1</option><option>2</option><option>3</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" name="toestemming" value="ja" required> Ik ga akkoord dat UNSTRUGGLE LABS mij mailt over mijn pre-order en de launch.</label>
+      <button type="submit">Reserveer met 10% korting</button>
+      <p class="small">Na inschrijving ontvang je je betaallink. Je kunt tot 14 dagen na levering kosteloos herroepen.</p>
+    </form>
+  </div>
+</div>
+
+<section>
+  <h2>Wat zit erin</h2>
+  <div class="grid">
+    <div class="ing"><b>Creatine monohydraat</b><span>3500 mg</span><p>Creatine verhoogt de fysieke prestaties bij opeenvolgende reeksen kortdurende, intensieve inspanning.*</p></div>
+    <div class="ing"><b>Magnesium bisglycinaat</b><span>~110 mg Mg</span><p>Magnesium draagt bij tot de vermindering van vermoeidheid en moeheid.</p></div>
+    <div class="ing"><b>L-tyrosine</b><span>500 mg</span><p>Aminozuur, onderdeel van een eiwitrijke voeding.</p></div>
+    <div class="ing"><b>L-theanine</b><span>200 mg</span><p>Aminozuur dat van nature in thee voorkomt.</p></div>
+    <div class="ing"><b>Zink</b><span>5 mg</span><p>Zink draagt bij tot een normale cognitieve functie.</p></div>
+    <div class="ing"><b>Vitamine B5</b><span>6 mg</span><p>Pantotheenzuur draagt bij tot een normale geestelijke prestatie.</p></div>
+    <div class="ing"><b>Vitamine B12</b><span>10 µg</span><p>Vitamine B12 draagt bij tot de vermindering van vermoeidheid en moeheid.</p></div>
+  </div>
+  <p class="small" style="margin-top:14px">* Het gunstige effect wordt verkregen bij een dagelijkse inname van 3 g creatine.</p>
+</section>
+
+<section>
+  <h2>Waarom UNSTRUGGLE</h2>
+  <div class="points">
+    <div><b>0 mg cafeïne</b><p class="small">Geen piek en crash. Neem je sachet 's ochtends of 's avonds.</p></div>
+    <div><b>Open doseringen</b><p class="small">Geen geheime blends. Je ziet precies wat je binnenkrijgt.</p></div>
+    <div><b>Zorgprofessional</b><p class="small">Ontwikkeld vanuit jarenlange ervaring in Nederlandse ziekenhuizen.</p></div>
+    <div><b>Door de brievenbus</b><p class="small">28 sachets in een doos die gewoon door je brievenbus past.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Veelgestelde vragen</h2>
+  <details><summary>Wanneer wordt mijn pre-order geleverd?</summary><p>De verwachte levering is begin mei 2027. We houden je per mail op de hoogte.</p></details>
+  <details><summary>Hoe gebruik ik het?</summary><p>Los 1 sachet per dag op in 250 ml water en drink direct op. Overschrijd de aanbevolen dagelijkse dosis niet.</p></details>
+  <details><summary>Kan ik annuleren?</summary><p>Ja. Je kunt je pre-order kosteloos annuleren tot levering, en tot 14 dagen na ontvangst herroepen. Mail naar info@puurheidhealthcare.nl.</p></details>
+  <details><summary>Voor wie is het niet geschikt?</summary><p>Niet bedoeld voor kinderen, zwangere vrouwen of vrouwen die borstvoeding geven. Gebruik je medicijnen? Overleg eerst met je arts. Een voedingssupplement is geen vervanging van een gevarieerde, evenwichtige voeding en een gezonde levensstijl.</p></details>
+</section>
+
+<footer>
+  UNSTRUGGLE LABS is een merk van Puurheid Healthcare · Amsterdam · <a href="mailto:info@puurheidhealthcare.nl">info@puurheidhealthcare.nl</a><br>
+  Prijzen incl. 9% btw, excl. verzendkosten indien van toepassing.
+</footer>
+</div>
+</body>
+</html>
